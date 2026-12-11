@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Sathwik Visuals — premium video editing, cinematic reels, sports edits and business promotions.">
+<title>Sathwik Visuals | Premium Creative Studio</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d8b568;--gold2:#f2d99c;--muted:#b9b4a8;--line:#3a3020}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:#f7f4ed;font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,90%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#090909ed;backdrop-filter:blur(12px);z-index:10;padding:0 5%}
+.brand{font-weight:900;letter-spacing:2.5px;color:var(--gold);font-size:18px}
+nav .links{display:flex;gap:25px;font-size:13px;color:#e9e3d7}
+nav .links a:hover{color:var(--gold)}
+.menu{display:none;background:none;color:var(--gold);border:1px solid var(--line);padding:7px 10px;border-radius:6px}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:90px 20px;background:linear-gradient(115deg,#080808f2,#080808a8),url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1800&q=85') center/cover}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:5px;font-weight:700}
+.hero h1{font-size:clamp(43px,8vw,86px);line-height:1.02;letter-spacing:-2px;margin:22px 0;color:var(--gold2)}
+.hero p{max-width:650px;margin:0 auto 30px;color:#ddd6c9;font-size:17px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);border-radius:3px;background:var(--gold);color:#111;font-size:12px;font-weight:800;letter-spacing:1px;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:var(--gold2)}
+.btn.outline{background:transparent;color:var(--gold)}
+section{padding:88px 0}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head span{color:var(--gold);font-size:11px;letter-spacing:4px;font-weight:700}
+.section-head h2{font-size:clamp(29px,5vw,43px);margin:8px 0;color:var(--gold2)}
+.section-head p{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-body{padding:22px}
+.card h3{color:var(--gold2);font-size:19px;margin-bottom:7px}
+.card p{color:var(--muted);font-size:14px}
+.about{background:#101010;border-top:1px solid #211b12;border-bottom:1px solid #211b12}
+.about-copy{max-width:760px;margin:auto;text-align:center;color:#d0c9bc;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:35px}
+.step{border:1px solid var(--line);background:#111;padding:22px;border-radius:7px}
+.step b{color:var(--gold);font-size:12px;letter-spacing:2px}
+.step h3{margin:9px 0;color:#f1dfb8}
+.step p{color:var(--muted);font-size:13px}
+.packages{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:760px;margin:auto}
+.package{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:8px;text-align:center}
+.package h3{color:var(--gold2);letter-spacing:2px}
+.price{font-size:32px;color:var(--gold);font-weight:900;margin:10px 0}
+.package p{font-size:13px;color:var(--muted)}
+.note{text-align:center;color:#8e887c;font-size:12px;margin-top:18px}
+.contact{background:linear-gradient(135deg,#1b160d,#090909);text-align:center;border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin:10px auto 25px}
+footer{padding:27px 15px;text-align:center;color:#8f887b;font-size:12px;border-top:1px solid var(--line)}
+footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:650px){
+ nav{height:66px}.menu{display:block}
+ nav .links{display:none;position:absolute;top:65px;left:0;right:0;background:#101010;padding:18px 5%;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}
+ nav .links.open{display:flex}
+ .hero{min-height:570px}.hero p{font-size:15px}
+ section{padding:65px 0}
+ .grid,.packages{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr}
+ .card img{height:205px}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home">SATHWIK VISUALS</a>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">MENU</button>
+  <div class="links">
+    <a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div>
+    <div class="eyebrow">PREMIUM CREATIVE STUDIO</div>
+    <h1>YOUR VISION.<br>OUR CREATION.</h1>
+    <p>We turn moments into stories with scroll-stopping reels, cinematic edits and creative videos for brands and creators.</p>
+    <div class="actions">
+      <a class="btn" href="#portfolio">EXPLORE OUR WORK</a>
+      <a class="btn outline" href="#contact">START A PROJECT</a>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+ <div class="wrap">
+  <div class="section-head"><span>WHAT WE CREATE</span><h2>OUR SERVICES</h2><p>Creative editing made to make your content stand out.</p></div>
+  <div class="grid">
+   <article class="card"><img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85" alt="Sports field"><div class="card-body"><h3>Sports & Cricket Edits</h3><p>High-energy highlights, beat sync, transitions and fan edits.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=85" alt="Creative video production"><div class="card-body"><h3>Cinematic Reels</h3><p>Beautiful pacing, colour grading and cinematic storytelling.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Modern business workspace"><div class="card-body"><h3>Business Promotions</h3><p>Promotional videos for shops, services, products and brands.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=85" alt="Creator recording content"><div class="card-body"><h3>Instagram Reels & Shorts</h3><p>Short-form edits designed for creators and social media pages.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="portfolio" class="about">
+ <div class="wrap">
+  <div class="section-head"><span>SELECTED WORK</span><h2>OUR PORTFOLIO</h2><p>Sample categories — add your own finished edits here.</p></div>
+  <div class="grid">
+   <article class="card"><div class="card-body"><h3>01 / Sports Edit</h3><p>Add your cricket or sports reel link here when ready.</p></div></article>
+   <article class="card"><div class="card-body"><h3>02 / Cinematic Reel</h3><p>Add your best cinematic edit link here when ready.</p></div></article>
+   <article class="card"><div class="card-body"><h3>03 / Business Promo</h3><p>Add a business advertisement sample here when ready.</p></div></article>
+   <article class="card"><div class="card-body"><h3>04 / Beat-Sync Edit</h3><p>Add your strongest beat-sync edit link here when ready.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><span>THE STUDIO</span><h2>ABOUT SATHWIK VISUALS</h2></div>
+  <p class="about-copy">Sathwik Visuals is a creative editing brand focused on quality, detail and storytelling. We help creators and businesses present their ideas through engaging visual content. Every frame deserves purpose. Every story deserves style.</p>
+  <div class="steps">
+   <div class="step"><b>01 — CONNECT</b><h3>Share your idea</h3><p>Tell us about your video, audience and creative vision.</p></div>
+   <div class="step"><b>02 — CREATE</b><h3>We edit your story</h3><p>We shape your footage into a polished visual experience.</p></div>
+   <div class="step"><b>03 — DELIVER</b><h3>Ready to share</h3><p>Receive your finished video and get ready to post.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="packages">
+ <div class="wrap">
+  <div class="section-head"><span>SIMPLE & CLEAR</span><h2>STARTER PACKAGES</h2><p>Indicative starting prices. Final quote depends on video length and editing complexity.</p></div>
+  <div class="packages">
+   <div class="package"><h3>STARTER REEL</h3><div class="price">₹199</div><p>Basic cuts, music sync and text for one short reel.</p></div>
+   <div class="package"><h3>CINEMATIC REEL</h3><div class="price">₹499</div><p>Detailed transitions, colour treatment and polished pacing.</p></div>
+  </div>
+  <p class="note">Prices are examples and can be changed before publishing.</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="section-head"><span>HAVE A PROJECT?</span><h2>LET'S CREATE TOGETHER</h2></div>
+  <p>Tell us what you have in mind. Let's make something memorable.</p>
+  <!-- Add your real Instagram and WhatsApp links before publishing. -->
+  <div class="actions">
+   <a class="btn" href="https://www.instagram.com/sathwik.legacy_22/" target="_blank" rel="noopener">INSTAGRAM</a>
+   <a class="btn outline" href="https://www.whatsapp.com/" target="_blank" rel="noopener">WHATSAPP</a>
+  </div>
+ </div>
+</section>
+
+<footer><strong>SATHWIK VISUALS</strong><br>Creating Visual Stories. Building Brands.<br>© 2026 Sathwik Visuals. All rights reserved.</footer>
+</body>
+</html>
